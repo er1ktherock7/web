@@ -1,0 +1,182 @@
+body{
+    background-color: var(--darkmode-black);
+}
+.publication-hero{
+    margin-bottom: 20px;
+}
+.publication-hero p{
+    max-width: 72ch;
+}
+#publications.title{
+    margin-bottom: 30px;
+}
+.publication-hero p{
+    max-width: 74ch;
+}
+.app-section{
+    margin-bottom: 60px;
+    color: var(--text-offwhite);
+}
+.section-heading{
+    margin-bottom: 24px;
+}
+.section-heading h2{
+    font-size: 2rem;
+    margin-bottom: 10px;
+    font-family: 'karla';
+}
+.section-heading p{
+    max-width: 72ch;
+    font-family: 'Open Sans', sans-serif;
+}
+.app-grid{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+.app-card{
+    display: grid;
+    gap: 18px;
+    background:
+    linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)),
+    rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 10px;
+    padding: 24px;
+    min-height: 260px;
+    box-shadow: rgba(0, 0, 0, 0.18) 0px 10px 30px -12px;
+}
+.app-card-top{
+    display: grid;
+    gap: 12px;
+}
+.app-card h3{
+    font-size: 1.5rem;
+    font-family: 'karla';
+}
+.app-card p{
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.55;
+}
+.publication-item > div{
+    align-self: start;
+}
+.publication-item a{
+    color: var(--link);
+    font-size: 1.1rem;
+    font-weight: 500;
+    width: max-content;
+    font-family: 'roboto';
+    margin-top: auto;
+}
+.image{
+    width: 20px;
+    height: 20px;
+    background-image: url(../img/icons/arrow.svg);
+    background-size: cover;
+    rotate: -45deg;
+    display: inline-block;
+}
+.app-card a:hover{
+    color: var(--link-hover);
+}
+.publication-item a img{
+    width: 20px;
+    rotate: -45deg;
+}
+.publications h1{
+    font-family: 'karla';
+}
+.publications h3{
+    font-family: 'roboto';
+}
+.publication-item img{
+    max-width: 100%;
+}
+.app-preview{
+    min-height: 100%;
+    padding: 24px;
+    border-radius: 8px;
+    background:
+    linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02)),
+    var(--background-black);
+    border: 1px solid rgba(255,255,255,0.08);
+    display: grid;
+    gap: 14px;
+}
+.app-preview-label{
+    width: max-content;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background-color: rgba(255,255,255,0.08);
+    color: currentColor;
+    font-size: .75rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+.app-preview strong{
+    font-family: 'karla';
+    font-size: 1.4rem;
+}
+.app-preview p{
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.5;
+}
+#publication-page.dark-mode-ativo .publications{
+    color: var(--darkmode);
+}
+#publication-page.dark-mode-ativo .app-card{
+    background:
+    linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)),
+    rgba(255,255,255,0.03);
+    border-color: rgba(255,255,255,0.08);
+}
+#publication-page.dark-mode-ativo .app-card a{
+    color: var(--light-green-detail);
+}
+#publication-page.dark-mode-ativo .app-card a:hover{
+    color: var(--light-green-detail-hover);
+}
+#publication-page.dark-mode-ativo .image{
+    background-image: url(../img/icons/arrow-dark.svg);
+}
+#publication-page.dark-mode-ativo .app-preview{
+    background:
+    linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)),
+    rgba(255,255,255,0.03);
+    border-color: rgba(255,255,255,0.08);
+}
+.math{
+    margin-top: 10px;
+    width: max-content;
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: block;
+    color: var(--background-black);
+    box-shadow: rgba(0, 0, 0, 0.15) 2.4px 2.4px 3.2px;
+}
+.math{
+    background-color: rgb(90, 178, 241);
+}
+.code{
+    background-color: rgb(90, 241, 211);
+}
+.music{
+    background-color: rgb(248, 116, 246);
+}
+.other{
+    background-color: rgb(248, 195, 95);
+}
+@media (max-width: 980px) {
+    .app-grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 650px) {
+    .app-grid{
+        grid-template-columns: 1fr;
+    }
+    .app-card{
+        min-height: auto;
+    }
+}
